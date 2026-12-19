@@ -1,0 +1,5 @@
+torch==2.15.0
+numpy==2.4.5
+pyarrow==26.0.1
+tokenizers==0.22.2
+matplotlib==3.10.8

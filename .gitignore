@@ -1,0 +1,21 @@
+__pycache__/
+.venv/
+.DS_Store
+tmp/
+data/raw/
+data/*.npy
+results/runs/*.pt
+*.log
+*.aux
+*.out
+*.fls
+*.fdb_latexmk
+data/manifest.json
+data/ptb.json
+data/tiny.json
+data/wiki.json
+output/*.zip
+ProjectProposal*.pdf
+# Keep the course submission and all report sources local.
+/report/
+/output/

@@ -1,0 +1,50 @@
+{
+  "tiny": {
+    "train": {
+      "raw_sha256": "8536df293072679ddff43a6c444a971af29cc4df03baa15c4677f767cec9e559",
+      "token_sha256": "6eb0fcd8adc994673957f2e7ae89ab9c9be18421375e34583bf51e890e4248a8",
+      "targets": 262144,
+      "records_used": 913,
+      "eos_targets": 912
+    },
+    "validation": {
+      "raw_sha256": "97348280f7a39906d9dde3e5613e505b870f4bbad0a93e1b30042b4caadedd01",
+      "token_sha256": "0008c13cd00ddf3a0d604496d6f4e412a44a8edbd2681b65bddab1ada9872e53",
+      "targets": 16384,
+      "records_used": 75,
+      "eos_targets": 74
+    }
+  },
+  "wiki": {
+    "train": {
+      "raw_sha256": "e83889baabc497075506f91975be5fac0d45c5290b6b20582c8cd1e853d0c9f7",
+      "token_sha256": "064a3633d15abb9bb523fc8bdae3d2736a0c948ab71bcfc127dcd5abddfcc1a4",
+      "targets": 262144,
+      "records_used": 1374,
+      "eos_targets": 1373
+    },
+    "validation": {
+      "raw_sha256": "204929b7ff9d6184953f867dedb860e40aa69c078fc1e54b3baaa8fb28511c4c",
+      "token_sha256": "5efb6bdee04afe10e6c0ad96e8701b1d77d20e303e51305881e3fa87fb219fdf",
+      "targets": 16384,
+      "records_used": 86,
+      "eos_targets": 85
+    }
+  },
+  "ptb": {
+    "train": {
+      "raw_sha256": "5a53760d31bbf160f7974534b5769f69fd4383c07fb17be6a04f392abb4cab36",
+      "token_sha256": "fa76b207a046857be61e69b9063af32eb1c496635c57a564028ff42aa9b447f4",
+      "targets": 262144,
+      "records_used": 6062,
+      "eos_targets": 6061
+    },
+    "validation": {
+      "raw_sha256": "9787220efe21c65cb730635963e7398933f23889c37cfcb50d728f2e59ac7c8f",
+      "token_sha256": "027dfb7c588ca7869b1f0e5d8c2e35f81df74fdf496da94ee73dd89d20715d13",
+      "targets": 16384,
+      "records_used": 366,
+      "eos_targets": 365
+    }
+  }
+}
