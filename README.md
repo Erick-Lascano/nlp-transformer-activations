@@ -2,9 +2,7 @@
 
 Erick Lascano · NLP final project · December 2026
 
-## AI disclosure
 
-I developed the project idea and research questions and wrote the original proposal. I used OpenAI Codex to generate the project code.
 ## What was measured
 
 The experiment compares GELU/GEGLU, SiLU/SwiGLU and ReLU/ReGLU on TinyStories, WikiText-2 raw and the language-modeling version of Penn Treebank. Each of 90 CPU training runs uses 326,592 parameters and 384 updates. The three initial seeds (17, 43, 89) were supplemented with two more (101, 131) for all conditions. The metric is final validation perplexity on corpus-specific byte BPE tokens. No test data was used. The small prefixes, tokenization, context and schedule limit comparisons with published full-corpus numbers.
@@ -47,3 +45,7 @@ For a fresh full grid in a separate location, pass `--out tmp/fresh/runs` to tra
 - [prepare.py](prepare.py) strips outer whitespace, skips empty rows and inserts a record separator. BPE uses the full byte alphabet and a training-only prefix, with record boundaries excluded from merges. [data/reference.json](data/reference.json) pins file and token hashes.
 - [model.py](model.py) defines the tied-embedding decoder. The two gated input projections share one concatenated linear layer. [train.py](train.py) fixes training and evaluation budgets, seeds, optimizer and schedule.
 - [test_project.py](test_project.py) checks causality, gate math, matched budgets and initialization, batch alignment and data integrity. [audit.py](audit.py) reloads all 90 checkpoints, uses log-softmax and indexed targets in batches of 16 to check saved losses, then computes count-based diagnostics. [analyze.py](analyze.py) validates the complete grid and creates the summaries and vector plots.
+
+## AI disclosure
+
+I developed the project idea and research questions and wrote the original proposal. I used OpenAI Codex to generate the project code.
