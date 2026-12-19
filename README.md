@@ -4,8 +4,7 @@ Erick Lascano · NLP final project · December 2026
 
 ## AI disclosure
 
-I developed the project idea and research questions and wrote the original proposal. I used OpenAI Codex to generate all the project code, run the experiments, and analyze the results.
-
+I developed the project idea and research questions and wrote the original proposal. I used OpenAI Codex to generate the project code.
 ## What was measured
 
 The experiment compares GELU/GEGLU, SiLU/SwiGLU and ReLU/ReGLU on TinyStories, WikiText-2 raw and the language-modeling version of Penn Treebank. Each of 90 CPU training runs uses 326,592 parameters and 384 updates. The three initial seeds (17, 43, 89) were supplemented with two more (101, 131) for all conditions. The metric is final validation perplexity on corpus-specific byte BPE tokens. No test data was used. The small prefixes, tokenization, context and schedule limit comparisons with published full-corpus numbers.
